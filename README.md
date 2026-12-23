@@ -14,8 +14,8 @@ agy plugin install https://github.com/equativ/maestro-plugin
 
 Then connect your account:
 
-1. In Antigravity, run `/mcp` and select the Maestro server.
-2. Choose **Authenticate**. Your browser opens the Equativ login page.
+1. In Antigravity, open `/plugin` and expand **Equativ Maestro** under **Installed**.
+2. Choose **Sign in**. Your browser opens the Equativ login page.
 3. Sign in with your Maestro account and accept the access request.
 
 ## What you can do
