@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "equativ-maestro",
+  "displayName": "Equativ Maestro",
+  "version": "1.0.0",
+  "description": "Manage Equativ Maestro deals and campaigns, diagnose delivery issues and pull performance reports in plain language, with your own Maestro permissions.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Why is my deal not delivering? Ask me for the deal ID, then diagnose it",
+    "Show last week's impressions and spend by deal, compared with the week before",
+    "Help me set up a CTV deal in France, and estimate the available inventory first"
+  ],
+  "author": {
+    "name": "Equativ",
+    "url": "https://equativ.com"
+  },
+  "homepage": "https://help.equativ.com/use-maestro-mcp/get-started-with-maestro-mcp-server",
+  "repository": "https://github.com/equativ/maestro-plugin",
+  "keywords": ["equativ", "maestro", "adtech", "programmatic", "advertising", "curation", "deals", "campaigns", "reporting", "ctv"]
+}
